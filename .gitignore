@@ -1,0 +1,21 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+
+# Android
+android/.gradle
+android/local.properties
+
+# iOS
+ios/Pods/
+
+# IDE
+.idea/
+.vscode/
+
+# Firebase (ВАЖНО)
+google-services.json
+GoogleService-Info.plist
